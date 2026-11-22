@@ -18,6 +18,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT_SKALEN = os.path.join(ROOT, 'skalen')
 OUT_DATEN = os.path.join(ROOT, 'daten')
 PLATE_W, PLATE_H = 60.0, 35.0           # Skalenblech in mm (= Außenkanten des Scans)
+MIKRO = ('© RaptorSDS · github.com/RaptorSDS/buderus-analog-temperaturanzeige · CC BY-NC 4.0 · '
+         'Verkauf und kommerzielle Nutzung verboten · ')
+MIKRO_H = 0.45                          # Versalhöhe der Mikroschrift in mm
 
 
 def font(names, size):
@@ -212,6 +215,25 @@ def zeichne(skala, cfg, mess, dpi):
         dr.ellipse([c[0] - rr, c[1] - rr, c[0] + rr, c[1] + rr], outline=0, width=lw)
         dr.line([c[0] - rr * 1.5, c[1], c[0] + rr * 1.5, c[1]], fill=0, width=lw)
         dr.line([c[0], c[1] - rr * 1.5, c[0], c[1] + rr * 1.5], fill=0, width=lw)
+    # Mikroschrift: innen entlang des Bogens und an der Oberkante
+    fm = font(F_REG, max(6, round(MIKRO_H / 0.708 * k)))
+    R_m = Rin - 0.55; a = U2A(0) + 2.0; a_end = U2A(vmax) - 2.0; i = 0
+    while True:
+        ch = MIKRO[i % len(MIKRO)]; w = fm.getlength(ch) / k
+        da = math.degrees(w / R_m)
+        if a + da > a_end:
+            break
+        if ch != ' ':
+            bb = fm.getbbox(ch); t = Image.new('L', (bb[2] + 8, bb[3] + 8), 0)
+            ImageDraw.Draw(t).text((4, 4), ch, font=fm, fill=255)
+            t = t.rotate(-(a + da / 2), resample=Image.BICUBIC, expand=True)
+            c = X(pt(a + da / 2, R_m))
+            img.paste(0, (round(c[0] - t.width / 2), round(c[1] - t.height / 2)), t)
+        a += da; i += 1
+    zeile = MIKRO * 3
+    while fm.getlength(zeile) / k > PLATE_W - 2:
+        zeile = zeile[:-1]
+    dr.text((PLATE_W / 2 * k, 0.75 * k), zeile, font=fm, fill=0, anchor='mm')
     # Beschriftungsblöcke aus dem Scan übernehmen (gerade gerichtet, geglättet)
     scg = Image.open(os.path.join(ROOT, cfg['scan'])).convert('L')
     for (x0, x1, y0, y1) in cfg['textbloecke']:

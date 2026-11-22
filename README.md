@@ -114,6 +114,9 @@ der eigenen Anlage mit einem Multimeter nachprüfen. Herstellerbezeichnungen auf
 ## Lizenz
 
 * **Skript** (`tools/`): [MIT](LICENSE)
-* **Skalen, Daten und Bilder** (`skalen/`, `daten/`, `scans/`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt) –
-  Weitergabe und Bearbeitung erlaubt, auch kommerziell, mit Namensnennung „RaptorSDS – buderus-analog-temperaturanzeige“.
-  Hersteller- und Markennamen auf den Skalenblechen (ZHFU, Heschen) gehören ihren jeweiligen Inhabern und fallen nicht unter diese Lizenz.
+* **Skalen, Daten und Bilder** (`skalen/`, `daten/`, `scans/`): [CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.md) –
+  Teilen und Bearbeiten mit Namensnennung erlaubt, **kommerzielle Nutzung und Verkauf verboten**,
+  auch das Einstellen gegen Geld auf anderen Websites oder Plattformen.
+
+Alle Skalen tragen eine **Mikroschrift** (ca. 0,45 mm Schrifthöhe) mit Urheber, Projekt-Link und Lizenzhinweis:
+innen entlang des Skalenbogens und an der Oberkante. Mit einer Lupe ist sie lesbar.
