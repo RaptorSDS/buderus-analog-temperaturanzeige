@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
 """
 Erzeugt Ersatzskalen (60 x 35 mm) für analoge Drehspul-Voltmeter vom Typ 85C1.
 

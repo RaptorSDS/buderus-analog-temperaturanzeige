@@ -110,3 +110,10 @@ Neue Kennlinien oder Beschriftungen werden oben in `tools/skalen.py` in `SKALEN`
 
 Keine offizielle Buderus-Unterlage. Die Kennlinien gelten für die Schaltung des Autors; vor dem Einsatz an
 der eigenen Anlage mit einem Multimeter nachprüfen. Herstellerbezeichnungen auf den Skalen stammen von den Original-Skalenblechen.
+
+## Lizenz
+
+* **Skript** (`tools/`): [MIT](LICENSE)
+* **Skalen, Daten und Bilder** (`skalen/`, `daten/`, `scans/`): [CC BY 4.0](LICENSE-CC-BY-4.0.txt) –
+  Weitergabe und Bearbeitung erlaubt, auch kommerziell, mit Namensnennung „RaptorSDS – buderus-analog-temperaturanzeige“.
+  Hersteller- und Markennamen auf den Skalenblechen (ZHFU, Heschen) gehören ihren jeweiligen Inhabern und fallen nicht unter diese Lizenz.
