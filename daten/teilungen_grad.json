@@ -1,0 +1,438 @@
+{
+  "grad_0-3V_brauchwasser": [
+    {
+      "T": 20,
+      "U": 2.47,
+      "winkel": 28.196,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 25,
+      "U": 2.375,
+      "winkel": 25.435,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 30,
+      "U": 2.28,
+      "winkel": 22.673,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 35,
+      "U": 2.1887,
+      "winkel": 20.019,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 40,
+      "U": 2.09,
+      "winkel": 17.15,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 45,
+      "U": 1.9639,
+      "winkel": 13.485,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 50,
+      "U": 1.83,
+      "winkel": 9.593,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 55,
+      "U": 1.7047,
+      "winkel": 5.949,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 60,
+      "U": 1.5811,
+      "winkel": 2.358,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 65,
+      "U": 1.462,
+      "winkel": -1.104,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 70,
+      "U": 1.35,
+      "winkel": -4.36,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 75,
+      "U": 1.2468,
+      "winkel": -7.359,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 80,
+      "U": 1.15,
+      "winkel": -10.175,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 85,
+      "U": 1.0556,
+      "winkel": -12.918,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 90,
+      "U": 0.96,
+      "winkel": -15.697,
+      "quelle": "Vorgabe"
+    }
+  ],
+  "grad_0-3V_kessel": [
+    {
+      "T": 20,
+      "U": 2.47,
+      "winkel": 28.196,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 25,
+      "U": 2.375,
+      "winkel": 25.435,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 30,
+      "U": 2.28,
+      "winkel": 22.673,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 35,
+      "U": 2.1887,
+      "winkel": 20.019,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 40,
+      "U": 2.09,
+      "winkel": 17.15,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 45,
+      "U": 1.9639,
+      "winkel": 13.485,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 50,
+      "U": 1.83,
+      "winkel": 9.593,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 55,
+      "U": 1.7047,
+      "winkel": 5.949,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 60,
+      "U": 1.5811,
+      "winkel": 2.358,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 65,
+      "U": 1.462,
+      "winkel": -1.104,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 70,
+      "U": 1.35,
+      "winkel": -4.36,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 75,
+      "U": 1.2468,
+      "winkel": -7.359,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 80,
+      "U": 1.15,
+      "winkel": -10.175,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 85,
+      "U": 1.0556,
+      "winkel": -12.918,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 90,
+      "U": 0.96,
+      "winkel": -15.697,
+      "quelle": "Vorgabe"
+    }
+  ],
+  "grad_0-3V_vorlauf": [
+    {
+      "T": 20,
+      "U": 2.47,
+      "winkel": 28.196,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 25,
+      "U": 2.375,
+      "winkel": 25.435,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 30,
+      "U": 2.28,
+      "winkel": 22.673,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 35,
+      "U": 2.1887,
+      "winkel": 20.019,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 40,
+      "U": 2.09,
+      "winkel": 17.15,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 45,
+      "U": 1.9639,
+      "winkel": 13.485,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 50,
+      "U": 1.83,
+      "winkel": 9.593,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 55,
+      "U": 1.7047,
+      "winkel": 5.949,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 60,
+      "U": 1.5811,
+      "winkel": 2.358,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 65,
+      "U": 1.462,
+      "winkel": -1.104,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 70,
+      "U": 1.35,
+      "winkel": -4.36,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 75,
+      "U": 1.2468,
+      "winkel": -7.359,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 80,
+      "U": 1.15,
+      "winkel": -10.175,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 85,
+      "U": 1.0556,
+      "winkel": -12.918,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 90,
+      "U": 0.96,
+      "winkel": -15.697,
+      "quelle": "Vorgabe"
+    }
+  ],
+  "grad_0-3V_ruecklauf": [
+    {
+      "T": 20,
+      "U": 2.47,
+      "winkel": 28.196,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 25,
+      "U": 2.375,
+      "winkel": 25.435,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 30,
+      "U": 2.28,
+      "winkel": 22.673,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 35,
+      "U": 2.1887,
+      "winkel": 20.019,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 40,
+      "U": 2.09,
+      "winkel": 17.15,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 45,
+      "U": 1.9639,
+      "winkel": 13.485,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 50,
+      "U": 1.83,
+      "winkel": 9.593,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 55,
+      "U": 1.7047,
+      "winkel": 5.949,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 60,
+      "U": 1.5811,
+      "winkel": 2.358,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 65,
+      "U": 1.462,
+      "winkel": -1.104,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 70,
+      "U": 1.35,
+      "winkel": -4.36,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 75,
+      "U": 1.2468,
+      "winkel": -7.359,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 80,
+      "U": 1.15,
+      "winkel": -10.175,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 85,
+      "U": 1.0556,
+      "winkel": -12.918,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 90,
+      "U": 0.96,
+      "winkel": -15.697,
+      "quelle": "Vorgabe"
+    }
+  ],
+  "grad_0-5V_aussen": [
+    {
+      "T": -20,
+      "U": 4.55,
+      "winkel": 37.777,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": -15,
+      "U": 4.4293,
+      "winkel": 35.553,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": -10,
+      "U": 4.3,
+      "winkel": 33.17,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": -5,
+      "U": 4.1446,
+      "winkel": 30.308,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 0,
+      "U": 3.97,
+      "winkel": 27.089,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 5,
+      "U": 3.7775,
+      "winkel": 23.541,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 10,
+      "U": 3.57,
+      "winkel": 19.718,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 15,
+      "U": 3.35,
+      "winkel": 15.664,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 20,
+      "U": 3.06,
+      "winkel": 10.32,
+      "quelle": "Vorgabe"
+    },
+    {
+      "T": 25,
+      "U": 2.7486,
+      "winkel": 4.581,
+      "quelle": "interpoliert"
+    },
+    {
+      "T": 30,
+      "U": 2.43,
+      "winkel": -1.29,
+      "quelle": "Vorgabe"
+    }
+  ]
+}
