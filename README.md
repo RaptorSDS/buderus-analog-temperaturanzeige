@@ -113,8 +113,8 @@ der eigenen Anlage mit einem Multimeter nachprüfen. Herstellerbezeichnungen auf
 
 ## Lizenz
 
-* **Skript** (`tools/`): [PolyForm Noncommercial 1.0.0](LICENSE) – Nutzung und Weitergabe nur nicht-kommerziell
-  und mit Nennung des Erstellers (`Required Notice` in [LICENSE](LICENSE) erhalten)
+* **Skript** (`tools/`): [PolyForm Noncommercial 1.0.0](LICENSE.md) – Nutzung und Weitergabe nur nicht-kommerziell
+  und mit Nennung des Erstellers (`Required Notice` in [LICENSE.md](LICENSE.md) erhalten)
 * **Skalen, Daten und Bilder** (`skalen/`, `daten/`, `scans/`): [CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.md) –
   Teilen und Bearbeiten mit Namensnennung erlaubt, **kommerzielle Nutzung und Verkauf verboten**,
   auch das Einstellen gegen Geld auf anderen Websites oder Plattformen.
